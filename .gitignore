@@ -1,0 +1,21 @@
+# Dependências (Nunca subir, pois são baixadas via npm install)
+node_modules/
+dist/
+
+# Variáveis de Ambiente (SEGURANÇA: Nunca subir senhas!)
+.env
+.env.local
+.env.test
+
+# Logs do NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema Operacional (Arquivos inúteis do Windows/Mac)
+Thumbs.db
+.DS_Store
+
+# IDEs (Configurações pessoais do seu VS Code)
+.vscode/
+.idea/
